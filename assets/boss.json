@@ -1,0 +1,44 @@
+{
+"size": [
+256,
+128
+],
+"rects": {
+"sandworm_head_open": [
+2,
+2,
+60,
+56
+],
+"sandworm_head_closed": [
+64,
+2,
+60,
+56
+],
+"sandworm_segment": [
+126,
+2,
+43,
+43
+],
+"sandworm_segment_b": [
+171,
+2,
+43,
+43
+],
+"sandworm_tail": [
+216,
+2,
+36,
+30
+],
+"sand_mound": [
+2,
+60,
+48,
+20
+]
+}
+}
