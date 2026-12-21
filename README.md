@@ -1,12 +1,50 @@
-# The Fallen King: Open World (Godot 4.8)
+# The Fallen King (Godot 4.8)
 
 An open-world action RPG prototype. The look is a 3D world (terrain, cliffs, water and buildings) dressed in 16 px-per-metre pixel textures, with upright pixel-art sprites for characters, trees and items. It has real-time lights and shadows, a day-night cycle, bloom and a tilt-shift depth-of-field camera.
 
-## Run
+## Download and play
+
+No install needed. Download the build for your computer, unzip it and run it.
+
+| Computer | Download | Size |
+|---|---|---|
+| **Windows** 10/11 (64-bit) | [TheFallenKing-Windows.zip](https://github.com/PRASHANT-SAJWAN/fallenking-godot/releases/latest/download/TheFallenKing-Windows.zip) | 38 MB |
+| **macOS** 11+ (Apple Silicon and Intel) | [TheFallenKing-macOS.zip](https://github.com/PRASHANT-SAJWAN/fallenking-godot/releases/latest/download/TheFallenKing-macOS.zip) | 59 MB |
+
+All versions are on the [Releases page](https://github.com/PRASHANT-SAJWAN/fallenking-godot/releases).
+
+### Windows
+1. Download **TheFallenKing-Windows.zip**, right-click it and choose **Extract All**.
+2. Double-click **TheFallenKing.exe**.
+3. If a blue "Windows protected your PC" box appears, click **More info**, then **Run anyway**.
+   This shows for any game that isn't signed with a paid certificate.
+
+### macOS
+1. Download **TheFallenKing-macOS.zip** and double-click it to unzip. You get **The Fallen King.app**
+   (you can drag it into Applications).
+2. The first time, **right-click** the app, choose **Open**, then **Open** again.
+   This is needed because the app isn't notarized by Apple.
+3. If macOS says the app "is damaged" or still won't open, go to **System Settings → Privacy & Security**,
+   scroll down and click **Open Anyway**. Or run this once in Terminal:
+   `xattr -dr com.apple.quarantine "/Applications/The Fallen King.app"`
+
+### Requirements
+A graphics card with Vulkan (Windows) or Metal (macOS) support. Most computers from 2016 on are fine.
+Saves are kept in your user folder, so they survive updates.
+
+## Run from source
 
 ```
-godot --path ~/Repositories/fallenking-godot          # play
+godot --path ~/Repositories/fallenking-godot          # play (needs Godot 4.8)
 godot -e --path ~/Repositories/fallenking-godot       # open in the editor
+```
+
+### Build the downloads yourself
+Install the Godot 4.8 export templates (Editor → Manage Export Templates), then:
+```
+mkdir -p builds/macos builds/windows
+godot --headless --export-release "macOS" builds/macos/TheFallenKing.zip
+godot --headless --export-release "Windows Desktop" builds/windows/TheFallenKing.exe
 ```
 
 ## Controls

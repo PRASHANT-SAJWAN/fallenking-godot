@@ -3,10 +3,12 @@ config_version=5
 
 [application]
 
-config/name="The Fallen King: Open World"
+config/name="The Fallen King"
 config/description="Open-world action RPG prototype: Blood Knight, Terraria-style inventory and weapons, livestock, mounts, base building."
 run/main_scene="res://scenes/main.tscn"
+config/version="0.1.0"
 config/features=PackedStringArray("4.8", "Forward Plus")
+config/icon="res://icon.png"
 
 [autoload]
 
